@@ -1,0 +1,61 @@
+Title,Price,Rating,Availability,Page,Product_URL
+Python for Beginners,38.05,One,Out of stock,1,https://books.toscrape.com/catalogue/sample-book-1.html
+Data Science Handbook,42.85,Five,In stock,1,https://books.toscrape.com/catalogue/sample-book-2.html
+Learning SQL,18.49,Two,In stock,1,https://books.toscrape.com/catalogue/sample-book-3.html
+The Art of Statistics,39.8,Four,In stock,1,https://books.toscrape.com/catalogue/sample-book-4.html
+Business Intelligence Basics,12.09,One,In stock,1,https://books.toscrape.com/catalogue/sample-book-5.html
+Machine Learning Essentials,9.49,One,In stock,1,https://books.toscrape.com/catalogue/sample-book-6.html
+Clean Code,18.28,Three,In stock,1,https://books.toscrape.com/catalogue/sample-book-7.html
+The Data Analyst's Toolkit,36.29,One,Out of stock,1,https://books.toscrape.com/catalogue/sample-book-8.html
+Storytelling with Data,17.35,Four,In stock,1,https://books.toscrape.com/catalogue/sample-book-9.html
+Practical Excel,27.72,One,In stock,1,https://books.toscrape.com/catalogue/sample-book-10.html
+Deep Learning Guide,35.7,One,In stock,1,https://books.toscrape.com/catalogue/sample-book-11.html
+Web Development Today,43.66,Five,In stock,1,https://books.toscrape.com/catalogue/sample-book-12.html
+Database Design,40.81,Four,In stock,1,https://books.toscrape.com/catalogue/sample-book-13.html
+Analytics at Work,21.06,One,In stock,1,https://books.toscrape.com/catalogue/sample-book-14.html
+Visualizing Information,52.99,Five,Out of stock,1,https://books.toscrape.com/catalogue/sample-book-15.html
+Programming Fundamentals,12.8,Four,In stock,1,https://books.toscrape.com/catalogue/sample-book-16.html
+The Book of Algorithms,12.55,One,In stock,1,https://books.toscrape.com/catalogue/sample-book-17.html
+Introduction to AI,36.38,Two,In stock,1,https://books.toscrape.com/catalogue/sample-book-18.html
+Data Mining Concepts,42.3,Four,In stock,1,https://books.toscrape.com/catalogue/sample-book-19.html
+The Curious Analyst,13.87,One,In stock,1,https://books.toscrape.com/catalogue/sample-book-20.html
+Python for Beginners Vol. 2,11.7,Three,In stock,2,https://books.toscrape.com/catalogue/sample-book-21.html
+Data Science Handbook Vol. 2,46.98,Three,Out of stock,2,https://books.toscrape.com/catalogue/sample-book-22.html
+Learning SQL Vol. 2,49.62,Four,In stock,2,https://books.toscrape.com/catalogue/sample-book-23.html
+The Art of Statistics Vol. 2,35.14,Five,In stock,2,https://books.toscrape.com/catalogue/sample-book-24.html
+Business Intelligence Basics Vol. 2,10.15,Four,In stock,2,https://books.toscrape.com/catalogue/sample-book-25.html
+Machine Learning Essentials Vol. 2,44.33,One,In stock,2,https://books.toscrape.com/catalogue/sample-book-26.html
+Clean Code Vol. 2,48.2,Four,In stock,2,https://books.toscrape.com/catalogue/sample-book-27.html
+The Data Analyst's Toolkit Vol. 2,25.87,Five,In stock,2,https://books.toscrape.com/catalogue/sample-book-28.html
+Storytelling with Data Vol. 2,37.88,Two,Out of stock,2,https://books.toscrape.com/catalogue/sample-book-29.html
+Practical Excel Vol. 2,15.64,Five,In stock,2,https://books.toscrape.com/catalogue/sample-book-30.html
+Deep Learning Guide Vol. 2,17.85,Three,In stock,2,https://books.toscrape.com/catalogue/sample-book-31.html
+Web Development Today Vol. 2,40.99,Four,In stock,2,https://books.toscrape.com/catalogue/sample-book-32.html
+Database Design Vol. 2,36.63,Three,In stock,2,https://books.toscrape.com/catalogue/sample-book-33.html
+Analytics at Work Vol. 2,33.1,One,In stock,2,https://books.toscrape.com/catalogue/sample-book-34.html
+Visualizing Information Vol. 2,15.68,One,In stock,2,https://books.toscrape.com/catalogue/sample-book-35.html
+Programming Fundamentals Vol. 2,20.69,Five,Out of stock,2,https://books.toscrape.com/catalogue/sample-book-36.html
+The Book of Algorithms Vol. 2,18.32,One,In stock,2,https://books.toscrape.com/catalogue/sample-book-37.html
+Introduction to AI Vol. 2,47.61,Two,In stock,2,https://books.toscrape.com/catalogue/sample-book-38.html
+Data Mining Concepts Vol. 2,18.77,Five,In stock,2,https://books.toscrape.com/catalogue/sample-book-39.html
+The Curious Analyst Vol. 2,45.84,One,In stock,2,https://books.toscrape.com/catalogue/sample-book-40.html
+Python for Beginners Vol. 3,20.58,Two,In stock,3,https://books.toscrape.com/catalogue/sample-book-41.html
+Data Science Handbook Vol. 3,50.92,Three,In stock,3,https://books.toscrape.com/catalogue/sample-book-42.html
+Learning SQL Vol. 3,49.19,Four,Out of stock,3,https://books.toscrape.com/catalogue/sample-book-43.html
+The Art of Statistics Vol. 3,17.99,Three,In stock,3,https://books.toscrape.com/catalogue/sample-book-44.html
+Business Intelligence Basics Vol. 3,26.59,One,In stock,3,https://books.toscrape.com/catalogue/sample-book-45.html
+Machine Learning Essentials Vol. 3,14.71,Two,In stock,3,https://books.toscrape.com/catalogue/sample-book-46.html
+Clean Code Vol. 3,19.59,Three,In stock,3,https://books.toscrape.com/catalogue/sample-book-47.html
+The Data Analyst's Toolkit Vol. 3,33.33,One,In stock,3,https://books.toscrape.com/catalogue/sample-book-48.html
+Storytelling with Data Vol. 3,28.14,Four,In stock,3,https://books.toscrape.com/catalogue/sample-book-49.html
+Practical Excel Vol. 3,26.77,Four,Out of stock,3,https://books.toscrape.com/catalogue/sample-book-50.html
+Deep Learning Guide Vol. 3,54.87,Two,In stock,3,https://books.toscrape.com/catalogue/sample-book-51.html
+Web Development Today Vol. 3,31.95,Four,In stock,3,https://books.toscrape.com/catalogue/sample-book-52.html
+Database Design Vol. 3,43.52,Two,In stock,3,https://books.toscrape.com/catalogue/sample-book-53.html
+Analytics at Work Vol. 3,15.18,One,In stock,3,https://books.toscrape.com/catalogue/sample-book-54.html
+Visualizing Information Vol. 3,45.23,One,In stock,3,https://books.toscrape.com/catalogue/sample-book-55.html
+Programming Fundamentals Vol. 3,36.03,Four,In stock,3,https://books.toscrape.com/catalogue/sample-book-56.html
+The Book of Algorithms Vol. 3,25.94,Two,Out of stock,3,https://books.toscrape.com/catalogue/sample-book-57.html
+Introduction to AI Vol. 3,32.87,One,In stock,3,https://books.toscrape.com/catalogue/sample-book-58.html
+Data Mining Concepts Vol. 3,48.46,Five,In stock,3,https://books.toscrape.com/catalogue/sample-book-59.html
+The Curious Analyst Vol. 3,39.97,Three,In stock,3,https://books.toscrape.com/catalogue/sample-book-60.html
